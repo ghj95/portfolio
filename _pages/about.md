@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a mechanical engineering student at ÉTS Montréal, interested in design and simulation for rail, transport and automotive.
+Mechanical engineering student at ÉTS Montréal, interested in design and simulation for rail, transport and automotive. Member of SynapsETS, the ÉTS exoskeleton club.
 
 Before ÉTS, I completed a BBA in business analytics and finance at HEC Montréal and worked as a data science research intern at Tech3Lab, on machine learning models that classify physiological signals.
 
@@ -79,11 +79,34 @@ I also competed in eleven case competitions with HEC, with nine podium finishes,
 }
 
 .tag {
-  background: #e9ecef;
-  color: #495057;
-  padding: 4px 12px;
-  border-radius: 999px;
+  border: 1px solid #d5d9dc;
+  color: #494e52;
+  padding: 2px 10px;
+  border-radius: 4px;
   font-size: 0.75em;
+}
+
+.project-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.project-text {
+  flex: 1 1 300px;
+}
+
+.project-media {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+.project-media img {
+  display: block;
+  width: 100%;
+  pointer-events: none;
 }
 </style>
 
@@ -93,18 +116,19 @@ I also competed in eleven case competitions with HEC, with nine podium finishes,
 
 ## [3D Modeling a Mechanical Pencil](/portfolio/posts/2026/12/blog-post-1/)
 
-<a href="/portfolio/posts/2026/12/blog-post-1/">
-  <img src="/portfolio/images/blog/porte_mine-1.webp" alt="Exploded view animation of the mechanical pencil" style="display: block; width: 100%; max-width: 650px; margin: 0 auto 15px;">
-</a>
-
-<div class="tags">
-  <span class="tag">SolidWorks</span>
-  <span class="tag">Blender</span>
+<div class="project-row">
+  <div class="project-text">
+    <div class="tags">
+      <span class="tag">SolidWorks</span>
+      <span class="tag">Blender</span>
+    </div>
+    <p>A 16-part Staedtler 925 mechanical pencil, measured from the physical product and modeled in SolidWorks. The assembly has three configurations (at rest, pressed and flexible), and the renders and animation were made in Blender. Two-person project.</p>
+    <a href="/portfolio/posts/2026/12/blog-post-1/" class="button-4" style="text-decoration: none;">Read the blog</a>
+  </div>
+  <div class="project-media">
+    <img src="/portfolio/images/blog/porte_mine-1.webp" alt="Exploded view animation of the mechanical pencil">
+  </div>
 </div>
-
-A 16-part Staedtler 925 mechanical pencil, measured from the physical product and modeled in SolidWorks. The assembly has three configurations (at rest, pressed and flexible), and the renders and animation were made in Blender. Two-person project.
-
-<a href="/portfolio/posts/2026/12/blog-post-1/" class="button-4" style="text-decoration: none;">Read the blog</a>
 
 ---
 
@@ -127,16 +151,18 @@ Research internship at HEC Montréal, from May to December 2025. The work includ
 
 # Software Projects
 
-## [Flappy Bird Reinforcement Learning Agent](https://github.com/ghj95/dqn_bird/tree/main){:target="_blank"}
+## [Q-Learning on Frozen Lake](https://github.com/ghj95/frozen_lake_q){:target="_blank"}
 
 <div class="tags">
   <span class="tag">Python</span>
-  <span class="tag">Stable Baselines 3</span>
-  <span class="tag">OpenCV</span>
-  <span class="tag">TensorBoard</span>
+  <span class="tag">Gymnasium</span>
+  <span class="tag">NumPy</span>
+  <span class="tag">Matplotlib</span>
 </div>
 
-An agent trained to play Flappy Bird with Deep Q-Learning. It reads the game through screen capture and plays by simulating key presses.
+An agent trained with Q-learning to cross a 4x4 frozen lake without falling into a hole. The blog post compares the results on slippery and non-slippery ice.
+
+<a href="/portfolio/posts/2025/03/blog-post-1/" class="button-4" style="text-decoration: none;">Read the blog</a>
 
 ## [PremierPredict: Football Match Predictor](https://github.com/ghj95/foot_forecast/blob/main/epl_predictor.ipynb){:target="_blank"}
 
