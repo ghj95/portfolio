@@ -1,22 +1,17 @@
 ---
 permalink: /
-title: "👋🏽 Hello there, I'm Gabriel!" 
+title: "👋🏽 Hello there, I'm Gabriel!"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
-
---- 
-
-👨🏽‍💻 I'm an undergraduate student at ÉTS Montréal, majoring in mechanical engineering.
-
-👨🏽‍💼 As a serial case competitor, I've traveled around the world to represent my university on both the national and global stages. My goal is to integrate this business expertise with practical engineering applications to solve real-word problems.
-
-🦿 My current interests lie in rehabilitation engineering and sports biomechanics.
-
 ---
 
-# Projects
+I'm a mechanical engineering student at ÉTS Montréal, interested in design and simulation for rail, transport and automotive. Member of SynapsETS, the ÉTS exoskeleton club.
+
+Before ÉTS, I completed a BBA in business analytics and finance at HEC Montréal and worked as a data science research intern at Tech3Lab, on machine learning models that classify physiological signals.
+
+I also competed in eleven case competitions with HEC, with nine podium finishes, and represented the university in the United States, the Netherlands and Thailand.
 
 <style>
   .button-4 {
@@ -75,100 +70,86 @@ redirect_from:
 .button-4:-webkit-details-marker {
   display: none;
 }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.tag {
+  background: #e9ecef;
+  color: #495057;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.75em;
+}
 </style>
 
-## [EquityLens: Serverless AI Financial News Analysis on AWS](https://github.com/ghj95/equity_lens_aws){:target="_blank"}
+---
 
-<div style="position: relative; overflow: hidden; margin-bottom: 20px;">
-  <div style="float: right; width: 300px; text-align: center; margin-left: 25px;">
-    <a href="https://equity-lens.streamlit.app" target="_blank">
-      <img src="./images/equitylens_app.png" alt="Illustration of EquityLens App" style="width: 100%; box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); margin-bottom: 15px;">
-    </a>
-    <a href="https://equity-lens.streamlit.app" target="_blank" style="text-decoration: none;">
-      <button class="button-4" role="button">Try the app</button>
-    </a>
-  </div>
-  
-<div>
-  This financial research tool <strong>transforms unstructured news articles into market insights</strong> for equity analysts. Built with <strong>LangChain</strong> and <strong>OpenAI's API</strong>, it implements a <em>Retrieval-Augmented Generation (RAG)</em> pipeline that ingests articles via <strong>Newspaper3k</strong> and processes multiple news sources simultaneously. The system uses <strong>FAISS vector search</strong> for semantic document retrieval and employs prompt engineering to extract relevant quotes with source attribution.
-  </div>
+# Engineering Projects
+
+## [3D Modeling a Mechanical Pencil](/portfolio/posts/2026/12/blog-post-1/)
+
+<a href="/portfolio/posts/2026/12/blog-post-1/">
+  <img src="/portfolio/images/blog/porte_mine-1.webp" alt="Exploded view animation of the mechanical pencil" style="display: block; width: 100%; max-width: 650px; margin: 0 auto 15px;">
+</a>
+
+<div class="tags">
+  <span class="tag">SolidWorks</span>
+  <span class="tag">Blender</span>
 </div>
 
+A 16-part Staedtler 925 mechanical pencil, measured from the physical product and modeled in SolidWorks. The assembly has three configurations (at rest, pressed and flexible), and the renders and animation were made in Blender. Two-person project.
 
-## [PremierPredict: Football Match Predictor App](https://github.com/ghj95/foot_forecast/blob/main/epl_predictor.ipynb){:target="_blank"}
+<a href="/portfolio/posts/2026/12/blog-post-1/" class="button-4" style="text-decoration: none;">Read the blog</a>
 
-<div style="position: relative; overflow: hidden; margin-bottom: 20px;">
-  <div style="float: right; width: 300px; text-align: center; margin-left: 25px;">
-    <a href="https://foot-forecast.streamlit.app" target="_blank">
-      <img src="./images/pp_app.png" alt="Illustration of PremierPredict App" style="width: 100%; box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); margin-bottom: 15px;">
-    </a>
-    <a href="https://foot-forecast.streamlit.app" target="_blank" style="text-decoration: none;">
-      <button class="button-4" role="button">Try the app</button>
-    </a>
-  </div>
-  
-  <div>
-    This machine learning web app <strong>delivers predictions for Premier League football matches</strong>. Leveraging <strong>25 years of historical match data</strong>, it was developed using a comprehensive feature engineering pipeline that extracts meaningful patterns from <em>team performance metrics</em>, <em>historical matchups</em>, and recent <em>form indicators</em>. 
-    The core algorithm uses <strong>Extreme Gradient Boosting (XGBoost)</strong> fine-tuned through  hyperparameter optimization, achieving <strong>48% prediction accuracy, 15% above average (baseline)</strong>. Try it out!
-  </div>
+---
+
+# Research
+
+## Eye Tracking and Deep Learning, Tech3Lab
+
+<div class="tags">
+  <span class="tag">Python</span>
+  <span class="tag">Machine learning</span>
+  <span class="tag">Eye tracking</span>
 </div>
 
+Research internship at HEC Montréal, from May to December 2025. The work included preprocessing pipelines and machine learning models for classifying physiological signals.
 
-<!-- ## [Frozen Lake Reinforcement Learning Agent](https://github.com/ghj95/frozen_lake_q){:target="_blank"}
+- *Towards a Cross-Participant Cognitive Load Classification Using Eye Tracking and Deep Learning*. Co-author, FLAIRS Conference Proceedings, 2026. [Read the paper](https://doi.org/10.32473/flairs.39.1.141863){:target="_blank"}
+- *A Deep Learning Approach for Detection of Visual Inhibition Using Eye Tracking and the Anti-Saccade Paradigm*. Co-author, abstract presented at the NeuroIS workshop, AMCIS 2025.
 
-<div style="position: relative; overflow: hidden; margin-bottom: 20px;">
-  <div style="float: right; width: 300px; text-align: center; margin-left: 25px;">
-    <a href="https://ghj95.github.io/portfolio/blog/2025/03/blog-post-1/" target="_blank">
-      <img src="./images/blog_ss.png" alt="Illustration of Frozen Lake Blog" style="width: 100%; box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); margin-bottom: 15px;">
-    </a>
-    <a href="https://ghj95.github.io/portfolio/blog/2025/03/blog-post-1/" target="_blank" style="text-decoration: none;">
-      <button class="button-4" role="button">Read the blog</button>
-    </a>
-  </div>
-  
-  <div>
-    This project <strong>implements Q-learning to solve the Frozen Lake environment</strong> from <strong>OpenAI Gymnasium</strong>, illustrating core reinforcement learning principles. Using a table-based approach with <strong>NumPy</strong>, the agent learns optimal paths through a grid to reach the goal while avoiding holes. The implementation integrates a <strong>dynamic learning rate</strong> and an <strong>epsilon-greedy strategy</strong> that gradually shifts from exploration to exploitation, highlighting the contrast between deterministic and stochastic environments.
-  </div>
-</div> -->
+---
 
-## [Flappy Bird Reinforcement Learning Agent](https://github.com/ghj95/dqn_bird/tree/main){:target="_blank"} 
-  
-  This reinforcement learning project **trains an agent to play Flappy Bird** using **Deep Q-Learning**, demonstrating advanced reinforcement learning in action. Built with *Stable Baselines 3* and *OpenCV*, it features a **custom game environment** that connects directly to the game interface through screen capture and input simulation. The implementation includes tailored reward structures that incentivize pipe navigation and performance visualization with TensorBoard, allowing real-time monitoring of the agent's learning progress as it masters increasingly complex gameplay strategies through trial and error.
+# Software Projects
 
+## [Flappy Bird Reinforcement Learning Agent](https://github.com/ghj95/dqn_bird/tree/main){:target="_blank"}
 
-## [Iris Flower Classifier App](https://github.com/ghj95/iris_app){:target="_blank"}
-
-<div style="position: relative; overflow: hidden; margin-bottom: 20px;">
-  <div style="float: right; width: 300px; text-align: center; margin-left: 25px;">
-    <a href="https://iris-class.streamlit.app" target="_blank">
-      <img src="./images/iris_app.png" alt="Illustration of Iris App" style="width: 100%; box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); margin-bottom: 15px;">
-    </a>
-    <a href="https://iris-class.streamlit.app" target="_blank" style="text-decoration: none;">
-      <button class="button-4" role="button">Try the app</button>
-    </a>
-  </div>
-  
-  <div>
-    This machine learning application <strong>classifies iris flowers</strong> using a <strong>random forest model</strong>, offering a hands-on demonstration of predictive analytics. Built with <em>Scikit-Learn</em>, it includes features such as real-time probability scoring and dynamic parameter selection, making it an interactive and flexible tool. 
-    <br><br>
-    Developed with <em>Streamlit</em>, the app provides a user-friendly interface for exploring machine learning concepts in classification and model performance evaluation.
-  </div>
+<div class="tags">
+  <span class="tag">Python</span>
+  <span class="tag">Stable Baselines 3</span>
+  <span class="tag">OpenCV</span>
+  <span class="tag">TensorBoard</span>
 </div>
 
+An agent trained to play Flappy Bird with Deep Q-Learning. It reads the game through screen capture and plays by simulating key presses.
 
-## [Stock Portfolio Optimizer App](https://github.com/ghj95/port_opt){:target="_blank"} 
+## [PremierPredict: Football Match Predictor](https://github.com/ghj95/foot_forecast/blob/main/epl_predictor.ipynb){:target="_blank"}
 
-<div style="position: relative; overflow: hidden; margin-bottom: 20px;">
-  <div style="float: right; width: 300px; text-align: center; margin-left: 25px;">
-    <a href="https://port-opt.streamlit.app" target="_blank">
-      <img src="./images/portfolio.png" alt="Illustration of Iris App" style="width: 100%; box-shadow: 0 0 10px rgba(0, 0, 0, 0.3); margin-bottom: 15px;">
-    </a>
-    <a href="https://port-opt.streamlit.app" target="_blank" style="text-decoration: none;">
-      <button class="button-4" role="button">Try the app</button>
-    </a>
-  </div>
-  
-  <div>
-    This project is designed to <strong>optimize stock portfolio allocations</strong> using <strong>modern portfolio theory</strong> and advanced risk assessment techniques. By implementing Monte Carlo simulations, the app estimates Value at Risk (VaR) and Conditional Value at Risk (CVaR) to enhance financial decision-making. It integrates the <em>Yahoo Finance API</em> and utilizes data analysis libraries such as <em>Pandas</em>, <em>NumPy</em>, and <em>Cvxp</em> for in-depth analysis and visualization.
-  </div>
+<div class="tags">
+  <span class="tag">Python</span>
+  <span class="tag">XGBoost</span>
+  <span class="tag">Streamlit</span>
 </div>
+
+A web app that predicts the results of Premier League matches. The model was trained on 25 years of match data and reaches 48% accuracy, compared with 33% for random guessing.
+
+<a href="https://foot-forecast.streamlit.app" target="_blank" class="button-4" style="text-decoration: none;">Try the app</a>
+
+---
+
+More projects on [GitHub](https://github.com/ghj95){:target="_blank"}.
