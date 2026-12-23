@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Mechanical engineering student at ÉTS Montréal, interested in design and simulation for rail, transport and automotive. Member of SynapsETS, the ÉTS exoskeleton club.
+Mechanical engineering student at ÉTS Montréal, interested in design and simulation for rail, transport and automotive.
 
 Before ÉTS, I completed a BBA in business analytics and finance at HEC Montréal and worked as a data science research intern at Tech3Lab, on machine learning models that classify physiological signals.
 
