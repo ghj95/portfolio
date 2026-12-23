@@ -74,16 +74,17 @@ I also competed in eleven case competitions with HEC, with nine podium finishes,
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin: 12px 0;
+  row-gap: 6px;
+  margin: 12px 0 12px -11px;
+  clip-path: inset(0 0 0 11px);
 }
 
 .tag {
-  border: 1px solid #d5d9dc;
-  color: #494e52;
-  padding: 2px 10px;
-  border-radius: 4px;
+  border-left: 1px solid #cfd4d7;
+  color: #6f777d;
+  padding: 0 10px;
   font-size: 0.75em;
+  line-height: 1.3;
 }
 
 .project-row {
@@ -114,7 +115,7 @@ I also competed in eleven case competitions with HEC, with nine podium finishes,
 
 # Engineering Projects
 
-## [3D Modeling a Mechanical Pencil](/portfolio/posts/2026/12/blog-post-1/)
+## 3D Modeling a Mechanical Pencil
 
 <div class="project-row">
   <div class="project-text">
@@ -138,20 +139,24 @@ I also competed in eleven case competitions with HEC, with nine podium finishes,
 
 <div class="tags">
   <span class="tag">Python</span>
-  <span class="tag">Machine learning</span>
-  <span class="tag">Eye tracking</span>
+  <span class="tag">XGBoost</span>
+  <span class="tag">Scikit-learn</span>
+  <span class="tag">Pytorch</span>
 </div>
 
 Research internship at HEC Montréal, from May to December 2025. The work included preprocessing pipelines and machine learning models for classifying physiological signals.
 
-- *Towards a Cross-Participant Cognitive Load Classification Using Eye Tracking and Deep Learning*. Co-author, FLAIRS Conference Proceedings, 2026. [Read the paper](https://doi.org/10.32473/flairs.39.1.141863){:target="_blank"}
-- *A Deep Learning Approach for Detection of Visual Inhibition Using Eye Tracking and the Anti-Saccade Paradigm*. Co-author, abstract presented at the NeuroIS workshop, AMCIS 2025.
+Rolon-Merette, T., **Hardy Joseph, G.**, J. Karran, A., Belanger, C., K. Coursaris, C., Sénécal, S., & Leger, P.-M.
+(2026). Towards a Cross-Participant Cognitive Load Classification Using Eye Tracking and Deep Learning. The
+International FLAIRS Conference Proceedings, 39(1).
+
+<a href="https://doi.org/10.32473/flairs.39.1.141863" target="_blank" class="button-4" style="text-decoration: none;">Read the paper</a>
 
 ---
 
 # Software Projects
 
-## [Q-Learning on Frozen Lake](https://github.com/ghj95/frozen_lake_q){:target="_blank"}
+## Q-Learning on Frozen Lake
 
 <div class="tags">
   <span class="tag">Python</span>
@@ -164,7 +169,7 @@ An agent trained with Q-learning to cross a 4x4 frozen lake without falling into
 
 <a href="/portfolio/posts/2025/03/blog-post-1/" class="button-4" style="text-decoration: none;">Read the blog</a>
 
-## [PremierPredict: Football Match Predictor](https://github.com/ghj95/foot_forecast/blob/main/epl_predictor.ipynb){:target="_blank"}
+## PremierPredict: Football Match Predictor
 
 <div class="tags">
   <span class="tag">Python</span>
