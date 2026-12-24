@@ -1,0 +1,15 @@
+---
+layout: archive
+title: "Blogue"
+permalink: /fr/blog/
+author_profile: true
+lang: fr
+alt_url: /blog/
+---
+
+{% include base_path %}
+
+{% assign posts_fr = site.pages | where: "blog_fr", true | sort: "date" %}
+{% for post in posts_fr %}
+  {% include archive-single.html %}
+{% endfor %}

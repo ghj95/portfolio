@@ -2,6 +2,8 @@
 permalink: /
 title: "👋🏽 Hello there, I'm Gabriel!"
 author_profile: true
+lang: en
+alt_url: /fr/
 redirect_from:
   - /about/
   - /about.html
@@ -123,7 +125,7 @@ I also competed in eleven case competitions with HEC, with nine podium finishes,
       <span class="tag">SolidWorks</span>
       <span class="tag">Blender</span>
     </div>
-    <p>A 16-part Staedtler 925 mechanical pencil, measured from the physical product and modeled in SolidWorks. The assembly has three configurations (at rest, pressed and flexible), and the renders and animation were made in Blender. Two-person project.</p>
+    <p>A 16-part Staedtler 925 mechanical pencil, measured from the physical product and modeled in SolidWorks. The assembly has three configurations, and the renders and animation were made in Blender. Two-person project.</p>
     <a href="/portfolio/posts/2026/12/blog-post-1/" class="button-4" style="text-decoration: none;">Read the blog</a>
   </div>
   <div class="project-media">

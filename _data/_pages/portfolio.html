@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Blog Posts"
+permalink: /blog/
+author_profile: true
+lang: en
+alt_url: /fr/blog/
+---
+
+{% include base_path %}
+
+
+{% for post in site.portfolio %}
+  {% include archive-single.html %}
+{% endfor %}
+

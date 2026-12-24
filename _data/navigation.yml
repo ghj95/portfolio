@@ -6,7 +6,9 @@
 
 main:
   - title: "Blog Posts"
+    title_fr: "Blogue"
     url: /blog/
+    url_fr: /fr/blog/
   
   # - title: "Portfolio"
   #   url: /blog-posts/

@@ -17,24 +17,31 @@
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
-    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if author.bio %}<p class="author__bio">{% if page.lang == "fr" %}{{ author.bio_fr | default: author.bio }}{% else %}{{ author.bio }}{% endif %}</p>{% endif %}
   </div>
 
   <div class="author__urls-wrapper">
-    <button class="btn btn--inverse">Links</button>
+    <button class="btn btn--inverse">{% if page.lang == "fr" %}Liens{% else %}Links{% endif %}</button>
     <ul class="author__urls social-icons">
       <!-- Font Awesome icons / Biographic information  -->
       {% if author.location %}
-        <li class="author__desktop"><i class="fa-solid fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ author.location }}</li>
+        <li class="author__desktop"><i class="fa-solid fa-location-dot icon-pad-right" aria-hidden="true"></i>{% if page.lang == "fr" %}{{ author.location_fr | default: author.location }}{% else %}{{ author.location }}{% endif %}</li>
       {% endif %}
       {% if author.employer %}
         <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</li>
       {% endif %}
+      {% assign cv = author.uri %}
+      {% if page.lang == "fr" and author.uri_fr %}
+        {% for f in site.static_files %}
+          {% assign f_url = f.path | prepend: site.baseurl %}
+          {% if f_url == author.uri_fr %}{% assign cv = author.uri_fr %}{% endif %}
+        {% endfor %}
+      {% endif %}
       {% if author.uri %}
-      <li><a href="{{ author.uri }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file icon-pad-right" aria-hidden="true"></i>CV</a></li>
+      <li><a href="{{ cv }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file icon-pad-right" aria-hidden="true"></i>CV</a></li>
       {% endif %}
       {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
+        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{% if page.lang == "fr" %}Courriel{% else %}{{ site.data.ui-text[site.locale].email_label | default: "Email" }}{% endif %}</a></li>
       {% endif %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->

@@ -1,0 +1,31 @@
+# The following is the order of the links in the header of the website.
+#
+# Changing the order here will adjust the order and you can also add additional
+# links. Removing a link prevents it from showing in the header, but does not
+# prevent it from being included in the site.
+
+main:
+  - title: "Blog Posts"
+    title_fr: "Blogue"
+    url: /blog/
+    url_fr: /fr/blog/
+  
+  # - title: "Portfolio"
+  #   url: /blog-posts/
+
+  # - title: "CV"
+  #   url: /files/Gabriel_Hardy_Joseph.pdf
+  #   target: "_blank"
+        
+
+  # - title: "Publications"
+  #   url: /publications/
+
+  # - title: "Talks"
+  #   url: /talks/    
+
+  # - title: "Teaching"
+  #   url: /teaching/    
+    
+  # - title: "Guide"
+  #   url: /markdown/

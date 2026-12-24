@@ -27,9 +27,12 @@ author:
   name             : "Gabriel Hardy-Joseph"
   pronouns         : # example: "she/her"  
   bio              : "Athlete with a passion for movement"
+  bio_fr           : "Athlète passionné par le mouvement"
   location         : "Montreal"
+  location_fr      : "Montréal"
   employer         : "ÉTS Montréal"
   uri              : /portfolio/files/Gabriel_Hardy_Joseph.pdf
+  uri_fr           : /portfolio/files/Gabriel_Hardy_Joseph_FR.pdf
   email            : "gabriel.hardy-joseph.1@ens.etsmtl.ca" 
 
   # Academic websites
