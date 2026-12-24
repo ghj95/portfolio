@@ -98,3 +98,16 @@
     border-left: 1px solid #cfd4d7;
   }
 }
+
+/* Logo spacing: tighter on phones so the menu links fit */
+.masthead__menu .masthead__logo {
+  margin-left: 0;
+  margin-right: 0;
+  padding-right: 1rem;
+
+  @include breakpoint($medium) {
+    margin-left: 40px;
+    margin-right: 30px;
+    padding-right: 2em;
+  }
+}
