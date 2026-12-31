@@ -37,6 +37,10 @@ Voici les 16 pièces, réparties dans les deux sous-assemblages utilisés :
 
 Le projet a été réalisé à deux. Le mécanisme intérieur a été modélisé par un coéquipier.
 
+## Modèle 3D
+
+{% include pencil-viewer.html lang="fr" %}
+
 ## Fonctionnement du mécanisme
 
 1. Au repos, une bague en laiton garde les doigts de la mâchoire serrés sur la mine.

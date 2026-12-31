@@ -1,0 +1,47 @@
+{% comment %} Interactive 3D model of the pencil. lang="en" or lang="fr". {% endcomment %}
+{% if include.lang == "fr" %}{% assign hint = "Glisser pour tourner, toucher une pièce pour la nommer" %}{% assign left = "Assemblé" %}{% assign right = "Éclaté" %}{% assign what = "Modèle 3D interactif du porte-mine" %}{% assign t_in = "Zoom avant" %}{% assign t_out = "Zoom arrière" %}{% assign t_reset = "Réinitialiser la vue" %}{% assign t_load = "Chargement du modèle 3D" %}{% assign t_fail = "Le modèle 3D n'a pas pu être chargé." %}{% else %}{% assign hint = "Drag to rotate, tap a part to name it" %}{% assign left = "Assembled" %}{% assign right = "Exploded" %}{% assign what = "Interactive 3D model of the mechanical pencil" %}{% assign t_in = "Zoom in" %}{% assign t_out = "Zoom out" %}{% assign t_reset = "Reset the view" %}{% assign t_load = "Loading the 3D model" %}{% assign t_fail = "The 3D model could not be loaded." %}{% endif %}
+<style>
+.viewer { margin: 0 0 30px; }
+.viewer__stage { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 6px; background: #dfe2e4; }
+.viewer__stage canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 0; cursor: grab; outline: none; transition: opacity 0.6s ease; }
+.viewer__stage canvas:active { cursor: grabbing; }
+.viewer.is-ready canvas { opacity: 1; }
+.viewer__load { position: absolute; left: 0; right: 0; top: 50%; text-align: center; font-size: 0.75em; color: #5f676d; transition: opacity 0.3s ease; pointer-events: none; }
+.viewer.is-ready .viewer__load { opacity: 0; }
+.viewer__tools { position: absolute; top: 8px; right: 8px; display: flex; }
+.viewer__tools button { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin: 0; padding: 0; border: 0; border-radius: 4px; background: none; box-shadow: none; color: #5f676d; cursor: pointer; }
+.viewer__tools button:hover { color: #2f7f93; }
+.viewer__tools button:focus-visible, .viewer__slider:focus-visible { outline: 2px solid #2f7f93; outline-offset: 1px; }
+.viewer__bar { display: flex; align-items: center; gap: 14px; max-width: 460px; margin: 14px auto 0; font-size: 0.75em; line-height: 1.3; color: #5f676d; }
+.viewer input.viewer__slider { flex: 1; min-width: 0; width: auto; height: 28px; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; -webkit-appearance: none; appearance: none; cursor: pointer; touch-action: pan-y; }
+.viewer__slider::-webkit-slider-runnable-track { height: 2px; background: #cfd4d7; border-radius: 1px; }
+.viewer__slider::-moz-range-track { height: 2px; background: #cfd4d7; border-radius: 1px; }
+.viewer__slider::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -8px; border: 0; border-radius: 50%; background: #2f7f93; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
+.viewer__slider::-moz-range-thumb { width: 18px; height: 18px; border: 0; border-radius: 50%; background: #2f7f93; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
+.page__content .viewer p.viewer__caption { margin: 6px 0 0; min-height: 1.3em; text-align: center; font-size: 0.75em; line-height: 1.3; color: #5f676d; }
+.viewer__caption span + span { margin-left: 10px; padding-left: 10px; border-left: 1px solid #cfd4d7; }
+@media (max-width: 600px) { .viewer__stage { aspect-ratio: 1 / 1; } }
+</style>
+<div class="viewer" data-model="{{ '/assets/models/porte_mine.glb' | prepend: site.baseurl }}" data-hint="{{ hint }}">
+  <div class="viewer__stage" role="group" aria-label="{{ what }}">
+    <span class="viewer__load">{{ t_load }}</span>
+    <div class="viewer__tools">
+      <button type="button" class="viewer__in" aria-label="{{ t_in }}" title="{{ t_in }}"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button>
+      <button type="button" class="viewer__out" aria-label="{{ t_out }}" title="{{ t_out }}"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10"/></svg></button>
+      <button type="button" class="viewer__reset" aria-label="{{ t_reset }}" title="{{ t_reset }}"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a5 5 0 1 0 1.6-3.7M3 2.5v2.8h2.8"/></svg></button>
+    </div>
+  </div>
+  <div class="viewer__bar"><span aria-hidden="true">{{ left }}</span><input class="viewer__slider" type="range" min="0" max="100" value="0" aria-label="{{ left }} / {{ right }}"><span aria-hidden="true">{{ right }}</span></div>
+  <p class="viewer__caption" aria-live="polite">{{ hint }}</p>
+  <script type="application/json" class="viewer__parts">{% if include.lang == "fr" %}{"1":["Capuchon","Aluminium anodisé"],"2":["Agrafe","Acier chromé"],"3":["Tube corps supérieur","Aluminium anodisé"],"4":["Bague indicateur de dureté","Acier chromé"],"5":["Manchon de préhension","Aluminium anodisé"],"6":["Tête","Acier chromé"],"7":["Mine","Graphite"],"8":["Mâchoire","Laiton"],"9":["Bague mécanisme","Laiton"],"10":["O-ring","NBR"],"11":["Support à mâchoire","Laiton"],"12":["Ressort","Acier"],"13":["Tube d'alimentation","HDPE"],"14":["Aiguille gomme","Acier"],"15":["Gomme à effacer","Vinyle"],"16":["Bague gomme","Acier"]}{% else %}{"1":["Cap","Anodized aluminum"],"2":["Clip","Chromed steel"],"3":["Upper body tube","Anodized aluminum"],"4":["Lead hardness indicator","Chromed steel"],"5":["Grip sleeve","Anodized aluminum"],"6":["Tip","Chromed steel"],"7":["Lead","Graphite"],"8":["Jaw","Brass"],"9":["Mechanism ring","Brass"],"10":["O-ring","NBR"],"11":["Jaw holder","Brass"],"12":["Spring","Steel"],"13":["Feed tube","HDPE"],"14":["Eraser needle","Steel"],"15":["Eraser","Vinyl"],"16":["Eraser ring","Steel"]}{% endif %}</script>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var root = document.querySelector('.viewer');
+  var fail = function (e) { console.error(e); root.querySelector('.viewer__load').textContent = {{ t_fail | jsonify }}; };
+  var go = function () { import('{{ "/assets/js/pencil-viewer.js" | prepend: site.baseurl }}').then(function (m) { return m.start(root); }).catch(fail); };
+  if (!('IntersectionObserver' in window)) { go(); return; }
+  var watch = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { watch.disconnect(); go(); } }, { rootMargin: '400px' });
+  watch.observe(root);
+});
+</script>
