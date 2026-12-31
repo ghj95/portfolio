@@ -42,7 +42,7 @@ export async function start(root) {
     if (o.userData.move) {
       movers.push({ node: o, from: o.position.clone(), move: new Vector3(...o.userData.move) });
       const id = parseInt(o.name.replace(/\D/g, '').slice(0, 4), 10);
-      o.traverse((m) => { if (m.isMesh) { m.material = m.material.clone(); m.userData.part = id; meshes.push(m); } });
+      o.traverse((m) => { if (m.isMesh) { m.material = m.material.clone(); if (id === 15) m.material.color.setScalar(0.62); m.userData.part = id; meshes.push(m); } });
     }
   });
   const pose = (e) => movers.forEach((m) => m.node.position.copy(m.from).addScaledVector(m.move, e));
@@ -79,11 +79,11 @@ export async function start(root) {
   function apply() {
     pose(explode);
     const mid = MathUtils.lerp(ends[0].mid, ends[1].mid, explode);
-    const half = MathUtils.lerp(ends[0].half, ends[1].half, explode) + 0.008;
+    const half = MathUtils.lerp(ends[0].half, ends[1].half, explode) + 0.003;
     gltf.scene.position.y = -mid;
     const t = Math.tan(MathUtils.degToRad(camera.fov / 2));
     axis.set(-Math.sin(tilt.rotation.z), Math.cos(tilt.rotation.z), 0).applyQuaternion(turn.copy(camera.quaternion).invert());
-    const dist = 1.08 * (Math.max((half * Math.abs(axis.x) + 0.012) / (t * camera.aspect), (half * Math.abs(axis.y) + 0.012) / t) + half * Math.abs(axis.z));
+    const dist = 1.04 * (Math.max((half * Math.abs(axis.x) + 0.006) / (t * camera.aspect), (half * Math.abs(axis.y) + 0.006) / t) + half * Math.abs(axis.z));
     camera.position.sub(controls.target).setLength(dist).add(controls.target);
     camera.zoom = zoom;
     camera.updateProjectionMatrix();

@@ -15,7 +15,7 @@ blog_fr: true
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 50px; margin: 0 0 30px;">
   <div style="flex: 1 1 300px; min-width: 0;">
-    <img src="/portfolio/images/blog/porte_mine-1.webp" alt="Animation en vue éclatée du porte-mine" style="display: block; width: 100%;">
+{% include pencil-viewer.html lang="fr" %}
   </div>
   <div style="flex: 1 1 300px; min-width: 0;">
 {% include drawing-deck.html set="drawings" lang="fr" %}
@@ -36,10 +36,6 @@ Voici les 16 pièces, réparties dans les deux sous-assemblages utilisés :
 | Intérieur | Mine, mâchoire, bague mécanisme, O-ring, support à mâchoire, ressort, tube d'alimentation, aiguille gomme, gomme à effacer, bague gomme | Graphite, laiton, NBR, acier, HDPE, vinyle |
 
 Le projet a été réalisé à deux. Le mécanisme intérieur a été modélisé par un coéquipier.
-
-## Modèle 3D
-
-{% include pencil-viewer.html lang="fr" %}
 
 ## Fonctionnement du mécanisme
 
@@ -91,7 +87,7 @@ Pour trouver la source de chaque interférence, toutes les pièces ont été sup
 
 ## Animation
 
-L'animation en haut de la page ne faisait pas partie des exigences du projet. Les pièces se séparent le long de l'axe du porte-mine, puis se rassemblent avec un léger rebond. Chaque direction compte 36 images, rendues à environ 10 secondes par image avec un fond transparent.
+L'animation de la [page d'accueil](/portfolio/fr/) ne faisait pas partie des exigences du projet. Les pièces se séparent le long de l'axe du porte-mine, puis se rassemblent avec un léger rebond. Chaque direction compte 36 images, rendues à environ 10 secondes par image avec un fond transparent.
 
 ## Résultat
 
