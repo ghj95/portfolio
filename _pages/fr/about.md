@@ -3,6 +3,7 @@ permalink: /fr/
 title: "👋🏽 Bonjour, je suis Gabriel !"
 author_profile: true
 lang: fr
+share_title: "Gabriel Hardy-Joseph | Génie mécanique"
 alt_url: /
 ---
 

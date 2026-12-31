@@ -3,6 +3,7 @@ permalink: /
 title: "👋🏽 Hello there, I'm Gabriel!"
 author_profile: true
 lang: en
+share_title: "Gabriel Hardy-Joseph | Mechanical Engineering"
 alt_url: /fr/
 redirect_from:
   - /about/
