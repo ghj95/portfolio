@@ -18,7 +18,7 @@ blog_fr: true
     <img src="/portfolio/images/blog/porte_mine-1.webp" alt="Animation en vue éclatée du porte-mine" style="display: block; width: 100%;">
   </div>
   <div style="flex: 1 1 300px; min-width: 0;">
-{% include drawing-deck.html lang="fr" %}
+{% include drawing-deck.html set="drawings" lang="fr" %}
   </div>
 </div>
 
@@ -76,16 +76,12 @@ Pour trouver la source de chaque interférence, toutes les pièces ont été sup
 
 ## Rendus
 
-Le projet exigeait deux images photoréalistes : le porte-mine complet et une vue en coupe. Les deux ont été faites dans Blender. L'assemblage a été exporté de SolidWorks avec chaque pièce comme objet séparé, et les matériaux ont été recréés dans Blender. La coupe a été faite avec un modificateur booléen appliqué à chaque pièce.
-
-<div style="display: flex; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap;">
-  <div style="width: 48%; min-width: 300px; margin-bottom: 15px;">
-    <img src="/portfolio/images/blog/porte_mine_full.png" alt="Rendu du porte-mine complet" style="width: 100%; box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);">
-    <p style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 5px;">Porte-mine complet</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 50px; margin: 0 0 30px;">
+  <div style="flex: 1 1 300px; min-width: 0;">
+    <p style="margin: 0;">Le projet exigeait deux images photoréalistes : le porte-mine complet et une vue en coupe. Les deux ont été faites dans Blender. L'assemblage a été exporté de SolidWorks avec chaque pièce comme objet séparé, et les matériaux ont été recréés dans Blender. La coupe a été faite avec un modificateur booléen appliqué à chaque pièce.</p>
   </div>
-  <div style="width: 48%; min-width: 300px; margin-bottom: 15px;">
-    <img src="/portfolio/images/blog/porte_mine_cut.png" alt="Rendu en coupe du porte-mine" style="width: 100%; box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);">
-    <p style="text-align: center; font-style: italic; font-size: 0.9em; margin-top: 5px;">Vue en coupe</p>
+  <div style="flex: 1 1 300px; min-width: 0;">
+{% include drawing-deck.html set="renders" lang="fr" %}
   </div>
 </div>
 
