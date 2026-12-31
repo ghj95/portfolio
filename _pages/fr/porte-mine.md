@@ -13,7 +13,14 @@ blog_fr: true
   <span style="border-left: 1px solid #cfd4d7; color: #6f777d; padding: 0 10px; font-size: 0.75em; line-height: 1.3;">Blender</span>
 </div>
 
-<img src="/portfolio/images/blog/porte_mine-1.webp" alt="Animation en vue éclatée du porte-mine" style="display: block; width: 100%; margin: 0 auto 25px;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin: 0 0 30px;">
+  <div style="flex: 1 1 300px; min-width: 0;">
+    <img src="/portfolio/images/blog/porte_mine-1.webp" alt="Animation en vue éclatée du porte-mine" style="display: block; width: 100%;">
+  </div>
+  <div style="flex: 1 1 300px; min-width: 0;">
+{% include drawing-deck.html lang="fr" %}
+  </div>
+</div>
 
 ## Le défi
 

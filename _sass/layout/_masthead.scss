@@ -111,3 +111,8 @@
     padding-right: 2em;
   }
 }
+
+/* Keep the thin line under the menu visible */
+.masthead .greedy-nav {
+  background: transparent;
+}
